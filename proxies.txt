@@ -1,0 +1,20 @@
+# --- Europe ---
+http://23235143-zone-custom-region-BG:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-CH:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-CZ:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-DE:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-EE:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-FR:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-NL:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-SK:ur7tRRac@eu.proxys5.net:6200
+
+# --- North America ---
+http://23235143-zone-custom-region-US:ur7tRRac@na.proxys5.net:6200
+# --- Asia / Oceania / Africa ---
+http://23235143-zone-custom-region-AU:ur7tRRac@as.proxys5.net:6200
+http://23235143-zone-custom-region-MY:ur7tRRac@as.proxys5.net:6200
+http://23235143-zone-custom-region-MZ:ur7tRRac@as.proxys5.net:6200
+http://23235143-zone-custom-region-NZ:ur7tRRac@as.proxys5.net:6200
+http://23235143-zone-custom-region-PH:ur7tRRac@as.proxys5.net:6200
+http://23235143-zone-custom-region-TH:ur7tRRac@as.proxys5.net:6200
+

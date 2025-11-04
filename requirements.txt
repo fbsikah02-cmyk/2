@@ -1,0 +1,4 @@
+playwright==1.44.0
+tenacity==8.4.1
+psutil==5.9.8
+

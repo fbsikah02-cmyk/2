@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  browser-automation:
+    build: .
+    environment:
+      - VISIT_INTERVAL=8.0
+      - MAX_CONCURRENT_VISITS=2
+      - MIN_STAY_SECONDS=5.0
+      - MAX_STAY_SECONDS=10.0
+      - DISPLAY=:99
+    volumes:
+      - .:/app
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 1G
+        reservations:
+          memory: 512M
